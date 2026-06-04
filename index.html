@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Control de Calificaciones</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Sistema de Control de Calificaciones</h1>
+
+        <div class="formulario">
+            <div>
+                <label>Número de cuenta:</label>
+                <input type="text" id="cuenta" placeholder="Ejemplo: 20261001001">
+            </div>
+
+            <div>
+                <label>Nombre del estudiante:</label>
+                <input type="text" id="nombre" placeholder="Nombre completo">
+            </div>
+
+            <div>
+                <label>Asignatura:</label>
+                <input type="text" id="asignatura" placeholder="Ejemplo: Programación">
+            </div>
+
+            <div>
+                <label>Nota I Parcial:</label>
+                <input type="number" id="parcial1" placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Nota II Parcial:</label>
+                <input type="number" id="parcial2" placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Nota III Parcial:</label>
+                <input type="number" id="parcial3" placeholder="0 - 100">
+            </div>
+        </div>
+
+        <div class="botones">
+            <button id="btnGuardar">Guardar registro</button>
+            <button id="btnLimpiar">Limpiar</button>
+        </div>
+
+        <div class="busqueda">
+            <label>Buscar por nombre:</label>
+            <input type="text" id="buscarNombre" placeholder="Escriba el nombre del estudiante">
+        </div>
+
+        <div class="resumen">
+            <div class="tarjeta">
+                <h3>Estudiantes registrados</h3>
+                <p id="contadorEstudiantes">0</p>
+            </div>
+
+            <div class="tarjeta aprobado">
+                <h3>Aprobados</h3>
+                <p id="contadorAprobados">0</p>
+            </div>
+
+            <div class="tarjeta reprobado">
+                <h3>Reprobados</h3>
+                <p id="contadorReprobados">0</p>
+            </div>
+
+            <div class="tarjeta promedio">
+                <h3>Promedio general</h3>
+                <p id="promedioGeneral">0.00</p>
+            </div>
+        </div>
+
+        <h2>Tabla de resultados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Cuenta</th>
+                    <th>Nombre</th>
+                    <th>Asignatura</th>
+                    <th>Parcial I</th>
+                    <th>Parcial II</th>
+                    <th>Parcial III</th>
+                    <th>Promedio</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaEstudiantes">
+                
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./renderer.js"></script>
+</body>
+</html>

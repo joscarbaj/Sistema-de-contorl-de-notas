@@ -1,0 +1,14 @@
+{
+  "name": "control-calificaciones-electron",
+  "version": "1.0.0",
+  "description": "Sistema de Control de Calificaciones en Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Oscar Escalante",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

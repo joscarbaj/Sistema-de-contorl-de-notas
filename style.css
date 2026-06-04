@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    width: 95%;
+    max-width: 1200px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #1e3a5f;
+    margin-top: 25px;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.formulario div {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #b8c1cc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1e3a5f;
+}
+
+.botones {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+#btnGuardar {
+    background: #198754;
+    color: white;
+}
+
+#btnLimpiar {
+    background: #6c757d;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.busqueda {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.busqueda input {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.tarjeta {
+    background: #f8f9fa;
+    border-left: 6px solid #1e3a5f;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.tarjeta h3 {
+    margin: 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.tarjeta p {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 10px 0 0;
+    color: #1e3a5f;
+}
+
+.aprobado {
+    border-left-color: #198754;
+}
+
+.aprobado p {
+    color: #198754;
+}
+
+.reprobado {
+    border-left-color: #dc3545;
+}
+
+.reprobado p {
+    color: #dc3545;
+}
+
+.promedio {
+    border-left-color: #0d6efd;
+}
+
+.promedio p {
+    color: #0d6efd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background: #1e3a5f;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #d0d7de;
+    padding: 10px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.estado-aprobado {
+    color: #198754;
+    font-weight: bold;
+}
+
+.estado-reprobado {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.btn-editar {
+    background: #ffc107;
+    color: black;
+}
+
+.btn-eliminar {
+    background: #dc3545;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
